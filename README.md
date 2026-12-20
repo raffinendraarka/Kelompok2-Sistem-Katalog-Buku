@@ -13,9 +13,9 @@ Aplikasi mobile berbasis Flutter untuk menampilkan katalog buku dan mengelola tr
 
 | No. | Nama | NIM | Tanggung Jawab |
 |---|---|---|---|
-| 1 | Nama Ketua | NIM | Project Manager, GitHub & Firebase |
-| 2 | Nama Anggota 2 | NIM | UI/UX Designer |
-| 3 | Nama Anggota 3 | NIM | Flutter Developer |
+| 1 | Arka Raffinendra | 112025001 | Project Manager, GitHub & Firebase |
+| 2 | Farid Hisyam | 112025003 | UI/UX Designer |
+| 3 | Bayu | NIM | Flutter Developer |
 
 ## Fitur Utama
 1. Login sederhana.
