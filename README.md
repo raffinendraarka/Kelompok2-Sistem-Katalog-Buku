@@ -1,17 +1,46 @@
-# katalog_buku
+# Kelompok2-Sistem-Katalog-Buku# Aplikasi Katalog & Peminjaman Buku
 
-A new Flutter project.
+Aplikasi mobile berbasis Flutter untuk menampilkan katalog buku dan mengelola transaksi peminjaman serta pengembalian buku menggunakan Firebase Cloud Firestore.
 
-## Getting Started
+## Teknologi
+- Flutter
+- Dart
+- Firebase Cloud Firestore
+- REST API
+- GitHub
 
-This project is a starting point for a Flutter application.
+## Anggota Kelompok
 
-A few resources to get you started if this is your first Flutter project:
+| No. | Nama | NIM | Tanggung Jawab |
+|---|---|---|---|
+| 1 | Arka Raffinendra | 112025001 | Project Manager, GitHub & Firebase |
+| 2 | Bayu | NIM | UI/UX Designer |
+| 3 | Farid Hisyam | 112025003 | Flutter Developer |
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Fitur Utama
+1. Login sederhana.
+2. Katalog dan pencarian buku.
+3. Form peminjaman buku.
+4. Riwayat peminjaman.
+5. Edit data peminjaman.
+6. Pengembalian buku.
+7. Hapus riwayat peminjaman.
+8. Filter status peminjaman.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Struktur Proyek
+
+```text
+lib/
+├── models/
+├── services/
+├── pages/
+└── widgets/
+```
+
+## Status Pengembangan
+- [x] Inisialisasi repositori
+- [ ] Desain UI/UX
+- [ ] Setup Flutter
+- [ ] Integrasi Firebase
+- [ ] Implementasi CRUD
+- [ ] Pengujian aplikasi
