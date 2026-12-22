@@ -33,6 +33,8 @@ Aplikasi mobile berbasis Flutter untuk menampilkan katalog buku dan mengelola tr
 
 ![Desain UI aplikasi](docs/desain-ui.png)
 
+🔗 [Lihat desain di Figma](https://www.figma.com/design/lKVVugoPQbB1oEOERpkSkV/Katalog_buku?node-id=0-1&p=f&t=rG3ZFzc48hkHzVBH-0)
+
 Halaman: Masuk, Beranda, Rincian Buku, Form Peminjaman, Peminjaman Saya, Ubah Peminjaman, dan Konfirmasi Hapus.
 
 ## Struktur Proyek
