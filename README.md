@@ -1,4 +1,6 @@
-# Kelompok2-Sistem-Katalog-Buku# Aplikasi Katalog & Peminjaman Buku
+# Kelompok2-Sistem-Katalog-Buku
+
+## Aplikasi Katalog & Peminjaman Buku
 
 Aplikasi mobile berbasis Flutter untuk menampilkan katalog buku dan mengelola transaksi peminjaman serta pengembalian buku menggunakan Firebase Cloud Firestore.
 
@@ -27,6 +29,12 @@ Aplikasi mobile berbasis Flutter untuk menampilkan katalog buku dan mengelola tr
 7. Hapus riwayat peminjaman.
 8. Filter status peminjaman.
 
+## Desain UI/UX
+
+![Desain UI aplikasi](docs/desain-ui.png)
+
+Halaman: Masuk, Beranda, Rincian Buku, Form Peminjaman, Peminjaman Saya, Ubah Peminjaman, dan Konfirmasi Hapus.
+
 ## Struktur Proyek
 
 ```text
@@ -39,8 +47,8 @@ lib/
 
 ## Status Pengembangan
 - [x] Inisialisasi repositori
-- [ ] Desain UI/UX
-- [ ] Setup Flutter
-- [ ] Integrasi Firebase
+- [x] Desain UI/UX
+- [x] Setup Flutter
+- [x] Integrasi Firebase
 - [ ] Implementasi CRUD
 - [ ] Pengujian aplikasi
